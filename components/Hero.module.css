@@ -1,0 +1,216 @@
+.hero {
+  position: relative;
+  padding-top: clamp(3.5rem, 8vw, 6rem);
+  padding-bottom: clamp(4rem, 9vw, 7rem);
+}
+
+.grid {
+  display: grid;
+  gap: clamp(3rem, 6vw, 4.5rem);
+  align-items: center;
+}
+
+.content {
+  min-width: 0;
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.4rem 0.85rem 0.4rem 0.7rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.statusDot {
+  width: 0.4rem;
+  height: 0.4rem;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 3px rgba(61, 220, 132, 0.16);
+}
+
+.title {
+  margin-top: 1.5rem;
+  font-size: clamp(2.35rem, 6vw, 4.1rem);
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  line-height: 1.03;
+  max-width: 18ch;
+}
+
+.highlight {
+  color: var(--accent);
+  /* Keeps the accent readable without a heavy gradient. */
+  text-shadow: 0 0 42px rgba(61, 220, 132, 0.22);
+}
+
+.intro {
+  margin-top: 1.6rem;
+  max-width: 54ch;
+  color: var(--text-muted);
+  font-size: clamp(1.0125rem, 1.5vw, 1.125rem);
+  line-height: 1.72;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 2.25rem;
+}
+
+.socials {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.25rem;
+  margin-top: 2.25rem;
+  padding-top: 1.75rem;
+  border-top: 1px solid var(--border);
+}
+
+.social,
+.socialDisabled {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  font-family: var(--font-mono);
+  color: var(--text-muted);
+  transition: color var(--dur) var(--ease);
+}
+
+.social:hover {
+  color: var(--accent);
+}
+
+.socialDisabled {
+  color: var(--text-dim);
+  cursor: not-allowed;
+}
+
+/* --------------------------------------------------------------------------
+   Profile photo
+   -------------------------------------------------------------------------- */
+
+.visual {
+  justify-self: center;
+  width: 100%;
+  max-width: 24rem;
+}
+
+.photoFrame {
+  position: relative;
+  margin: 0;
+  padding: 0.65rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background:
+    linear-gradient(160deg, rgba(61, 220, 132, 0.08), transparent 55%),
+    var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.photoInner {
+  overflow: hidden;
+  border-radius: 13px;
+  background: var(--bg-elevated);
+  aspect-ratio: 5 / 6;
+}
+
+.photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: saturate(1.02);
+}
+
+.photo[data-placeholder="true"] {
+  object-fit: contain;
+  padding: 1.5rem;
+  opacity: 0.9;
+}
+
+.corner {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  border: 1px solid var(--accent);
+  opacity: 0.55;
+}
+
+.corner[data-corner="tl"] {
+  top: -1px;
+  left: -1px;
+  border-right: 0;
+  border-bottom: 0;
+  border-top-left-radius: var(--radius-lg);
+}
+
+.corner[data-corner="tr"] {
+  top: -1px;
+  right: -1px;
+  border-left: 0;
+  border-bottom: 0;
+  border-top-right-radius: var(--radius-lg);
+}
+
+.corner[data-corner="bl"] {
+  bottom: -1px;
+  left: -1px;
+  border-right: 0;
+  border-top: 0;
+  border-bottom-left-radius: var(--radius-lg);
+}
+
+.corner[data-corner="br"] {
+  bottom: -1px;
+  right: -1px;
+  border-left: 0;
+  border-top: 0;
+  border-bottom-right-radius: var(--radius-lg);
+}
+
+.badge {
+  position: absolute;
+  left: 50%;
+  bottom: -1rem;
+  transform: translateX(-50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.9rem;
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  background: var(--bg-elevated);
+  color: var(--text-muted);
+  font-size: 0.72rem;
+  white-space: nowrap;
+  box-shadow: var(--shadow-sm);
+}
+
+.badgeDot {
+  width: 0.35rem;
+  height: 0.35rem;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+@media (min-width: 60rem) {
+  .grid {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  }
+
+  .visual {
+    justify-self: end;
+    max-width: 26rem;
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "valentine-agu-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal developer portfolio for Valentine Agu \u2014 Software Developer | Aspiring AI Engineer.",
+  "author": "Valentine Agu",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf .next"
+  },
+  "dependencies": {
+    "next": "15.5.29",
+    "nodemailer": "10.6.4",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/nodemailer": "^8.0.2",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "5.9.3"
+  }
+}

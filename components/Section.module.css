@@ -1,0 +1,7 @@
+.header {
+  max-width: 60ch;
+}
+
+.header + * {
+  margin-top: clamp(2.5rem, 4.5vw, 3.5rem);
+}
