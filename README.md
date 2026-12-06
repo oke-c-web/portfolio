@@ -1,6 +1,6 @@
 # Valentine Agu — Developer Portfolio
 
-A personal developer portfolio for **Valentine Agu** — *Software Developer | Aspiring AI Engineer*.
+A personal developer portfolio for **Valentine Agu** — *Aspiring AI Engineer | Software Developer*.
 
 Modern dark interface, green accent, responsive layout, accessible markup, SEO metadata, and a contact form that sends a real email through a configured provider.
 

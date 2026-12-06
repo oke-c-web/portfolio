@@ -54,7 +54,7 @@ const GITHUB_URL = "https://github.com/oke-c-web";
 export const siteConfig = {
   name: "Valentine Agu",
   shortName: "VALENTINE AGU",
-  title: "Software Developer | Aspiring AI Engineer",
+  title: "Aspiring AI Engineer | Software Developer",
   location: "Nigeria",
   /** Used for canonical URLs, sitemap and social metadata. */
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
