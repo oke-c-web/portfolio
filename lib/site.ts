@@ -2,7 +2,7 @@
  * Single source of truth for the portfolio's content.
  *
  * Editing your text, links, skills or projects should not require touching
- * component code — change the values here and the UI updates.
+ * component code: change the values here and the UI updates.
  *
  * Anything marked `null` is a placeholder on purpose: no email address or
  * LinkedIn profile has been invented. Replace the `null` with the real value
@@ -59,14 +59,14 @@ export const siteConfig = {
   /** Used for canonical URLs, sitemap and social metadata. */
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
   description:
-    "Valentine Agu is a software developer from Nigeria building practical software, exploring AI engineering with RAG systems, and working with Python, Go, and modern web tooling.",
+    "Valentine Agu is a software developer from Nigeria building practical software, exploring AI engineering with RAG systems, and working with Go, Python, and modern web tooling.",
   headline: "Building Ideas Into Real-World Software.",
   intro:
     "I'm Valentine Agu, a software developer passionate about building practical solutions, exploring AI engineering, and turning ideas into functional software.",
   github: GITHUB_URL,
-  /** Placeholder — replace with your real profile URL when you have one. */
+  /** Placeholder: replace with your real profile URL when you have one. */
   linkedin: null as string | null,
-  /** Placeholder — replace with the address that should receive messages. */
+  /** Placeholder: replace with the address that should receive messages. */
   email: null as string | null,
 } as const;
 
@@ -80,24 +80,24 @@ export const navLinks: NavLink[] = [
 ];
 
 export const aboutParagraphs: string[] = [
-  "I'm a software developer based in Nigeria, and most of what I know has come from building things and then figuring out why they broke. I started with Python because it let me turn an idea into a working program quickly, and that loop — write, test, fix, understand — is still how I learn best.",
-  "Today I work mostly on the backend side of applications: designing APIs, shaping data, and making sure the pieces fit together cleanly. Alongside that I've been going deeper into AI engineering, building a retrieval-augmented generation (RAG) chatbot that reads documents, chunks them, embeds them, and answers questions from the retrieved context. Building it taught me more about embeddings and retrieval quality than any tutorial could.",
-  "I also program in Go, which has changed the way I think about simplicity, explicit error handling, and small, readable programs. Whether I'm working alone or alongside other developers, my approach is the same: understand the problem properly before writing code, keep the solution readable, and leave the project in a state someone else can pick up.",
-  "I'm not claiming to know everything. I'm early in my career and I'm honest about that — what I bring is consistent practice, real projects I can walk through line by line, and a genuine interest in building software that people actually use.",
+  "I'm a software developer based in Nigeria, and most of what I know has come from building things and then figuring out why they broke. Go is where I started: the language's insistence on explicit errors and small, readable programs shaped how I think about code, and the loop of write, test, fix, understand is still how I learn best.",
+  "Python came next, and it is where most of my recent work lives. It gave me the libraries to work with data and APIs quickly, which is what led me into AI engineering. I built a retrieval-augmented generation (RAG) chatbot that reads documents, chunks them, embeds them, and answers questions from the retrieved context, and building it taught me more about embeddings and retrieval quality than any tutorial could.",
+  "Alongside that I've been working on the backend side of applications: designing APIs, shaping data, and making sure the pieces fit together cleanly. Whether I'm working alone or alongside other developers, my approach is the same. Understand the problem properly before writing code, keep the solution readable, and leave the project in a state someone else can pick up.",
+  "I'm not claiming to know everything. I'm early in my career and I'm honest about that. What I bring is consistent practice, real projects I can walk through line by line, and a genuine interest in building software that people actually use.",
 ];
 
 export const aboutFacts: { label: string; value: string }[] = [
   { label: "Based in", value: "Nigeria" },
   { label: "Focus", value: "Backend & AI engineering" },
-  { label: "Working with", value: "Python, Go, JavaScript" },
+  { label: "Working with", value: "Go, Python, JavaScript" },
   { label: "Currently", value: "RAG systems & REST APIs" },
 ];
 
 export const skillGroups: SkillGroup[] = [
   {
     title: "Programming Languages",
-    summary: "Languages I write day to day across scripting, services, and the web.",
-    skills: ["Python", "Go (Golang)", "JavaScript"],
+    summary: "Languages I write day to day across services, scripting, and the web.",
+    skills: ["Go (Golang)", "Python", "JavaScript"],
   },
   {
     title: "Web Development",
@@ -167,26 +167,11 @@ export const projects: Project[] = [
     featured: true,
   },
   {
-    slug: "learning-python",
-    name: "Python Learning Projects",
-    tagline: "Practical exercises from my Python track",
-    description:
-      "A working record of my Python progress: exercises, small utilities, and problem-solving practice. It is deliberately public and unpolished in places, because it shows how I actually learn — by writing code, reviewing it, and improving it.",
-    tech: ["Python", "Problem solving"],
-    links: [
-      {
-        label: "Source code",
-        href: GITHUB_URL + "/learning-python",
-        primary: true,
-      },
-    ],
-  },
-  {
     slug: "go-projects",
     name: "Go Projects",
-    tagline: "My Go programming journey",
+    tagline: "Where my programming started",
     description:
-      "A set of Go repositories where I practise the language's core ideas: explicit error handling, small packages, and readable programs. valage is a small Go project, and go-reloaded rebuilds text from formatted input, which is a good exercise in parsing and string handling.",
+      "My first language, and still the one I use when I want a small, explicit program. These repositories are where I practised Go's core ideas: error handling you cannot ignore, small packages, and readable code. valage is a small Go project, and go-reloaded rebuilds text from formatted input, which is a good exercise in parsing and string handling.",
     tech: ["Go", "CLI", "Parsing"],
     links: [
       { label: "Go repositories", href: GITHUB_URL, primary: true },
@@ -196,12 +181,51 @@ export const projects: Project[] = [
       { name: "go-reloaded", href: GITHUB_URL + "/go-reloaded" },
     ],
   },
+  {
+    slug: "learning-python",
+    name: "Python Learning Projects",
+    tagline: "Practical exercises from my Python track",
+    description:
+      "After Go, Python is where my recent work lives. This repository is a working record of that progress: exercises, small utilities, and problem-solving practice. It is deliberately public and unpolished in places, because it shows how I actually learn by writing code, reviewing it, and improving it.",
+    tech: ["Python", "Problem solving"],
+    links: [
+      {
+        label: "Source code",
+        href: GITHUB_URL + "/learning-python",
+        primary: true,
+      },
+    ],
+  },
 ];
 
 export const journey: JourneyItem[] = [
   {
+    period: "Learning track",
+    title: "Go Programming",
+    kind: "Learning",
+    description:
+      "My first language. I learned Go through small programs rather than large frameworks: the standard library, interfaces, error handling, and writing code that stays readable as it grows.",
+    highlights: [
+      "valage and go-reloaded repositories",
+      "CLI programs and text parsing exercises",
+      "Idiomatic Go: explicit errors, small packages",
+    ],
+  },
+  {
+    period: "Learning track",
+    title: "Python Development",
+    kind: "Learning",
+    description:
+      "Came after Go, and became the language I reach for most. I keep a public repository of exercises and utilities so the progress is visible rather than claimed.",
+    highlights: [
+      "Fundamentals, data structures and scripting",
+      "Working with libraries, files and APIs",
+      "Learning in public via learning-python",
+    ],
+  },
+  {
     period: "Ongoing",
-    title: "AI Engineering — Retrieval-Augmented Generation",
+    title: "AI Engineering: Retrieval-Augmented Generation",
     kind: "Learning",
     description:
       "Studying how AI applications are assembled around language models: document ingestion, chunking strategies, embeddings, vector retrieval, and grounding answers in retrieved context.",
@@ -216,7 +240,7 @@ export const journey: JourneyItem[] = [
     title: "Backend Development",
     kind: "Learning",
     description:
-      "Learning to design APIs that are predictable and easy to consume — routing, request validation, status codes, JSON contracts, and error handling that tells the client what actually went wrong.",
+      "Learning to design APIs that are predictable and easy to consume: routing, request validation, status codes, JSON contracts, and error handling that tells the client what actually went wrong.",
     highlights: [
       "FastAPI services and REST endpoints",
       "HTTP methods, status codes and JSON payloads",
@@ -230,33 +254,9 @@ export const journey: JourneyItem[] = [
     description:
       "Building and maintaining my own projects from idea to deployed result. NaijaStackForge is the longest running of these, and it is where most of my frontend and data-modelling experience comes from.",
     highlights: [
-      "NaijaStackForge — content platform with Supabase",
-      "RAG chatbot — Python retrieval pipeline",
-      "Ongoing Python and Go practice repositories",
-    ],
-  },
-  {
-    period: "Learning track",
-    title: "Go Programming",
-    kind: "Learning",
-    description:
-      "Working through Go deliberately, with small programs rather than large frameworks: the standard library, interfaces, error handling, and writing code that stays readable as it grows.",
-    highlights: [
-      "valage and go-reloaded repositories",
-      "CLI programs and text parsing exercises",
-      "Idiomatic Go: explicit errors, small packages",
-    ],
-  },
-  {
-    period: "Learning track",
-    title: "Python Development",
-    kind: "Learning",
-    description:
-      "My first language and still the one I reach for most. I keep a public repository of exercises and utilities so the progress is visible rather than claimed.",
-    highlights: [
-      "Fundamentals, data structures and scripting",
-      "Working with libraries, files and APIs",
-      "Learning in public via learning-python",
+      "NaijaStackForge: content platform with Supabase",
+      "RAG chatbot: Python retrieval pipeline",
+      "Ongoing Go and Python practice repositories",
     ],
   },
   {
@@ -268,7 +268,7 @@ export const journey: JourneyItem[] = [
     highlights: [
       "Project-based learning",
       "Peer and mentor feedback",
-      "Applied practice in Python and the web stack",
+      "Applied practice across Go, Python and the web stack",
     ],
   },
 ];

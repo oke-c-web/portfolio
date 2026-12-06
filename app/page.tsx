@@ -20,8 +20,8 @@ const personSchema = {
     addressCountry: "NG",
   },
   knowsAbout: [
-    "Python",
     "Go",
+    "Python",
     "JavaScript",
     "FastAPI",
     "REST APIs",

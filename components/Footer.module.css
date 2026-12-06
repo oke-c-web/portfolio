@@ -2,7 +2,7 @@
   position: relative;
   margin-top: clamp(2rem, 5vw, 4rem);
   border-top: 1px solid var(--border);
-  background: linear-gradient(180deg, transparent, rgba(61, 220, 132, 0.03));
+  background: linear-gradient(180deg, transparent, rgba(78, 133, 253, 0.03));
 }
 
 .inner {

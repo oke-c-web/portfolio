@@ -47,8 +47,8 @@ export default function ProfilePhoto() {
               ? "Profile photograph placeholder for Valentine Agu"
               : "Valentine Agu, software developer"
           }
-          width={520}
-          height={620}
+          width={1000}
+          height={1250}
           className={styles.photo}
           loading="eager"
           decoding="async"
@@ -63,7 +63,7 @@ export default function ProfilePhoto() {
 
       <figcaption className={styles.badge}>
         <span className={styles.badgeDot} aria-hidden="true" />
-        <span className="mono">Python · Go · FastAPI</span>
+        <span className="mono">Go · Python · FastAPI</span>
       </figcaption>
     </figure>
   );
