@@ -44,7 +44,7 @@ export type Project = {
 export type JourneyItem = {
   period: string;
   title: string;
-  kind: "Training" | "Learning" | "Project";
+  kind: "Training" | "Learning" | "Project" | "Fellowship";
   description: string;
   highlights: string[];
 };
@@ -54,15 +54,15 @@ const GITHUB_URL = "https://github.com/oke-c-web";
 export const siteConfig = {
   name: "Valentine Agu",
   shortName: "VALENTINE AGU",
-  title: "Aspiring AI Engineer | Software Developer",
-  location: "Benue State, Nigeria",
+  title: "AI Engineer | RAG, Python and Go",
+  location: "Otukpo, Benue State, Nigeria",
   /** Used for canonical URLs, sitemap and social metadata. */
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://valentine-agu-portfolio.onrender.com",
   description:
-    "Valentine Agu is a software developer based in Nigeria building practical software, exploring AI engineering with RAG systems, and working with Go, Python, and modern web tooling.",
+    "Valentine Agu is an AI engineer based in Otukpo, Nigeria, building retrieval-augmented applications and practical software with Go, Python, and modern web tooling.",
   headline: "Building Ideas Into Real-World Software.",
   intro:
-    "I'm Valentine Agu, a software developer passionate about building practical solutions, exploring AI engineering, and turning ideas into functional software.",
+    "I'm Valentine Agu, an AI engineer building practical solutions: retrieval-augmented applications, backend services, and the interfaces on top of them.",
   github: GITHUB_URL,
   linkedin: "https://www.linkedin.com/in/valentine-agu-58b61739b" as string | null,
   email: "aguval007@gmail.com" as string | null,
@@ -78,14 +78,14 @@ export const navLinks: NavLink[] = [
 ];
 
 export const aboutParagraphs: string[] = [
-  "I'm a software developer based in Benue State, Nigeria, and most of what I know has come from building things and then figuring out why they broke. Go is where I started: the language's insistence on explicit errors and small, readable programs shaped how I think about code, and the loop of write, test, fix, understand is still how I learn best.",
+  "I'm an AI engineer based in Otukpo, Benue State, Nigeria, and most of what I know has come from building things and then figuring out why they broke. Go is where I started: the language's insistence on explicit errors and small, readable programs shaped how I think about code, and the loop of write, test, fix, understand is still how I learn best.",
   "Python came next, and it is where most of my recent work lives. It gave me the libraries to work with data and APIs quickly, which is what led me into AI engineering. I built a retrieval-augmented generation (RAG) chatbot that reads documents, chunks them, embeds them, and answers questions from the retrieved context, and building it taught me more about embeddings and retrieval quality than any tutorial could.",
   "Alongside that I've been working on the backend side of applications: designing APIs, shaping data, and making sure the pieces fit together cleanly. Whether I'm working alone or alongside other developers, my approach is the same. Understand the problem properly before writing code, keep the solution readable, and leave the project in a state someone else can pick up.",
   "I'm not claiming to know everything. I'm early in my career and I'm honest about that. What I bring is consistent practice, real projects I can walk through line by line, and a genuine interest in building software that people actually use.",
 ];
 
 export const aboutFacts: { label: string; value: string }[] = [
-  { label: "Based in", value: "Benue State, Nigeria" },
+  { label: "Based in", value: "Otukpo, Benue State, Nigeria" },
   { label: "Focus", value: "Backend & AI engineering" },
   { label: "Working with", value: "Go, Python, TypeScript" },
   { label: "Currently", value: "RAG systems & REST APIs" },
@@ -105,7 +105,7 @@ export const skillGroups: SkillGroup[] = [
   {
     title: "Backend Development",
     summary: "Designing and exposing services that other software can rely on.",
-    skills: ["FastAPI", "REST APIs", "HTTP methods", "JSON"],
+    skills: ["Go net/http", "REST APIs", "HTTP methods", "JSON"],
   },
   {
     title: "AI Engineering",
@@ -259,7 +259,7 @@ export const journey: JourneyItem[] = [
     description:
       "Learning to design APIs that are predictable and easy to consume: routing, request validation, status codes, JSON contracts, and error handling that tells the client what actually went wrong.",
     highlights: [
-      "FastAPI services and REST endpoints",
+      "Go net/http servers and REST endpoints",
       "HTTP methods, status codes and JSON payloads",
       "Environment-based configuration",
     ],
@@ -277,27 +277,15 @@ export const journey: JourneyItem[] = [
     ],
   },
   {
-    period: "Mar 2026",
-    title: "Learn2Earn NG Piscine: Go",
-    kind: "Training",
+    period: "Nov 2025 to Present",
+    title: "Fellow, Learn2Earn NG",
+    kind: "Fellowship",
     description:
-      "My entry into programming: an intensive Go piscine at Cole Tech Yard. It was the first time I wrote code every day, worked through exercises I could not solve at first, and learned to read errors instead of avoiding them.",
+      "A full-time, tuition-free AI-native software engineering fellowship founded by Iyin Aboyeji, working on-site in Otukpo, Benue State. It opened with an intensive Go piscine at Cole Tech Yard, then grew into full-stack engineering with AI at the core: Python, backend and frontend development, databases and APIs, Git and agile workflows.",
     highlights: [
-      "Daily Go exercises, shell scripts included (piscine-go)",
-      "Built ascii-art-web, go-reloaded and cli-app",
-      "Learned to debug by reading the error, not guessing",
-    ],
-  },
-  {
-    period: "Jul 2026",
-    title: "Learn2Earn Fellowship: Python",
-    kind: "Training",
-    description:
-      "A project-based fellowship where I started Python properly. Worked in a team on a Library Manager CLI, owning the delete-a-book flow, then moved into AI engineering and retrieval-augmented generation.",
-    highlights: [
-      "Team project: Library Manager CLI (delete-book flow)",
-      "Python fundamentals through to files, APIs and libraries",
-      "Peer and mentor review on every project",
+      "Shipped a RAG chatbot that answers strictly from a PDF's own text (ChromaDB, Claude API)",
+      "Built NaijaStackForge, a community platform for all 36 Nigerian states and the FCT, in vanilla JavaScript and Supabase with row-level security",
+      "Publishing Go projects, including a tested web server (ascii-art-web) and a conference booking CLI",
     ],
   },
 ];

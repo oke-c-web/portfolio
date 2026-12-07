@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   creator: siteConfig.name,
   keywords: [
     "Valentine Agu",
-    "software developer",
+    "AI engineer",
     "AI engineer",
     "Python developer",
     "Go developer",

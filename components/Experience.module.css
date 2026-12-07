@@ -97,6 +97,12 @@
   color: var(--accent);
 }
 
+.kind[data-kind="Fellowship"] {
+  border-color: var(--accent-dim);
+  background: var(--accent-wash);
+  color: var(--accent);
+}
+
 .kind[data-kind="Project"] {
   border-color: #5c4a24;
   background: rgba(240, 186, 92, 0.09);

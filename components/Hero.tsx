@@ -12,7 +12,7 @@ export default function Hero() {
           <Reveal>
             <span className={styles.status}>
               <span className={styles.statusDot} aria-hidden="true" />
-              Aspiring AI Engineer · Software Developer
+              AI Engineer · RAG, Python and Go
             </span>
           </Reveal>
 

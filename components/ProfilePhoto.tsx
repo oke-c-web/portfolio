@@ -45,7 +45,7 @@ export default function ProfilePhoto() {
           alt={
             isPlaceholder
               ? "Profile photograph placeholder for Valentine Agu"
-              : "Valentine Agu, software developer"
+              : "Valentine Agu, AI engineer"
           }
           width={1000}
           height={1250}
@@ -63,7 +63,7 @@ export default function ProfilePhoto() {
 
       <figcaption className={styles.badge}>
         <span className={styles.badgeDot} aria-hidden="true" />
-        <span className="mono">Go · Python · FastAPI</span>
+        <span className="mono">Go · Python · RAG</span>
       </figcaption>
     </figure>
   );
