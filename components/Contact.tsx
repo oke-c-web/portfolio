@@ -347,7 +347,7 @@ export default function Contact() {
               <p>
                 The contact form sends a real email through a configured provider.
                 If it is not configured on a deployment, the form says so instead
-                of faking a success message — use GitHub in that case.
+                of faking a success message — email me directly in that case.
               </p>
             </div>
           </div>

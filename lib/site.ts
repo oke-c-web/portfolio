@@ -55,19 +55,17 @@ export const siteConfig = {
   name: "Valentine Agu",
   shortName: "VALENTINE AGU",
   title: "Aspiring AI Engineer | Software Developer",
-  location: "Nigeria",
+  location: "Benue State, Nigeria",
   /** Used for canonical URLs, sitemap and social metadata. */
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://valentine-agu-portfolio.onrender.com",
   description:
-    "Valentine Agu is a software developer from Nigeria building practical software, exploring AI engineering with RAG systems, and working with Go, Python, and modern web tooling.",
+    "Valentine Agu is a software developer based in Nigeria building practical software, exploring AI engineering with RAG systems, and working with Go, Python, and modern web tooling.",
   headline: "Building Ideas Into Real-World Software.",
   intro:
     "I'm Valentine Agu, a software developer passionate about building practical solutions, exploring AI engineering, and turning ideas into functional software.",
   github: GITHUB_URL,
-  /** Placeholder: replace with your real profile URL when you have one. */
-  linkedin: null as string | null,
-  /** Placeholder: replace with the address that should receive messages. */
-  email: null as string | null,
+  linkedin: "https://www.linkedin.com/in/valentine-agu-58b61739b" as string | null,
+  email: "aguval007@gmail.com" as string | null,
 } as const;
 
 export const navLinks: NavLink[] = [
@@ -80,16 +78,16 @@ export const navLinks: NavLink[] = [
 ];
 
 export const aboutParagraphs: string[] = [
-  "I'm a software developer based in Nigeria, and most of what I know has come from building things and then figuring out why they broke. Go is where I started: the language's insistence on explicit errors and small, readable programs shaped how I think about code, and the loop of write, test, fix, understand is still how I learn best.",
+  "I'm a software developer based in Benue State, Nigeria, and most of what I know has come from building things and then figuring out why they broke. Go is where I started: the language's insistence on explicit errors and small, readable programs shaped how I think about code, and the loop of write, test, fix, understand is still how I learn best.",
   "Python came next, and it is where most of my recent work lives. It gave me the libraries to work with data and APIs quickly, which is what led me into AI engineering. I built a retrieval-augmented generation (RAG) chatbot that reads documents, chunks them, embeds them, and answers questions from the retrieved context, and building it taught me more about embeddings and retrieval quality than any tutorial could.",
   "Alongside that I've been working on the backend side of applications: designing APIs, shaping data, and making sure the pieces fit together cleanly. Whether I'm working alone or alongside other developers, my approach is the same. Understand the problem properly before writing code, keep the solution readable, and leave the project in a state someone else can pick up.",
   "I'm not claiming to know everything. I'm early in my career and I'm honest about that. What I bring is consistent practice, real projects I can walk through line by line, and a genuine interest in building software that people actually use.",
 ];
 
 export const aboutFacts: { label: string; value: string }[] = [
-  { label: "Based in", value: "Nigeria" },
+  { label: "Based in", value: "Benue State, Nigeria" },
   { label: "Focus", value: "Backend & AI engineering" },
-  { label: "Working with", value: "Go, Python, JavaScript" },
+  { label: "Working with", value: "Go, Python, TypeScript" },
   { label: "Currently", value: "RAG systems & REST APIs" },
 ];
 
@@ -97,12 +95,12 @@ export const skillGroups: SkillGroup[] = [
   {
     title: "Programming Languages",
     summary: "Languages I write day to day across services, scripting, and the web.",
-    skills: ["Go (Golang)", "Python", "JavaScript"],
+    skills: ["Go (Golang)", "Python", "JavaScript", "TypeScript"],
   },
   {
     title: "Web Development",
     summary: "Building and styling responsive, accessible interfaces.",
-    skills: ["HTML", "CSS", "JavaScript"],
+    skills: ["HTML", "CSS", "JavaScript", "Next.js"],
   },
   {
     title: "Backend Development",
@@ -114,8 +112,9 @@ export const skillGroups: SkillGroup[] = [
     summary: "Applied work on retrieval-based AI applications.",
     skills: [
       "Retrieval-Augmented Generation (RAG)",
-      "AI application development",
-      "Embeddings",
+      "Embeddings and semantic search",
+      "ChromaDB vector search",
+      "Claude API",
       "Document processing",
     ],
   },
@@ -153,9 +152,9 @@ export const projects: Project[] = [
     tech: [
       "Python",
       "RAG",
-      "Embeddings",
-      "text-embedding-3-small",
-      "Document processing",
+      "ChromaDB",
+      "all-MiniLM-L6-v2",
+      "Claude API",
     ],
     links: [
       {
@@ -171,14 +170,32 @@ export const projects: Project[] = [
     name: "Go Projects",
     tagline: "Where my programming started",
     description:
-      "My first language, and still the one I use when I want a small, explicit program. These repositories are where I practised Go's core ideas: error handling you cannot ignore, small packages, and readable code. valage is a small Go project, and go-reloaded rebuilds text from formatted input, which is a good exercise in parsing and string handling.",
+      "My first language, and still the one I use when I want a small, explicit program. These repositories are where I practised Go's core ideas: error handling you cannot ignore, small packages, and readable code. go-reloaded rebuilds text from formatted input, cli-app is a conference booking CLI with its own tests, and piscine-go holds the exercise set I worked through, shell scripts included.",
     tech: ["Go", "CLI", "Parsing"],
     links: [
       { label: "Go repositories", href: GITHUB_URL, primary: true },
     ],
     repositories: [
-      { name: "valage", href: GITHUB_URL + "/valage" },
+      { name: "ascii-art-web", href: GITHUB_URL + "/ascii-art-web" },
       { name: "go-reloaded", href: GITHUB_URL + "/go-reloaded" },
+      { name: "cli-app", href: GITHUB_URL + "/cli-app" },
+      { name: "piscine-go", href: GITHUB_URL + "/piscine-go" },
+      { name: "valage", href: GITHUB_URL + "/valage" },
+    ],
+  },
+  {
+    slug: "ascii-art-web",
+    name: "ASCII Art Web",
+    tagline: "A Go web app that renders text as ASCII art",
+    description:
+      "A small Go server that turns typed text into banner-style ASCII art in three fonts: standard, shadow and thinkertoy. It handles multi-line input, blank lines and column alignment, and answers with the right status code when a request is malformed. Covered by a test suite for banner parsing and every route.",
+    tech: ["Go", "net/http", "HTML templates", "Testing"],
+    links: [
+      {
+        label: "Source code",
+        href: GITHUB_URL + "/ascii-art-web",
+        primary: true,
+      },
     ],
   },
   {
@@ -231,7 +248,7 @@ export const journey: JourneyItem[] = [
       "Studying how AI applications are assembled around language models: document ingestion, chunking strategies, embeddings, vector retrieval, and grounding answers in retrieved context.",
     highlights: [
       "Built a RAG chatbot end to end",
-      "Worked with embeddings (text-embedding-3-small)",
+      "Worked with embeddings (all-MiniLM-L6-v2) and ChromaDB",
       "Learned how chunking and retrieval affect answer quality",
     ],
   },
@@ -260,15 +277,27 @@ export const journey: JourneyItem[] = [
     ],
   },
   {
-    period: "Training",
-    title: "Learn2Earn Training",
+    period: "Mar 2026",
+    title: "Learn2Earn NG Piscine: Go",
     kind: "Training",
     description:
-      "Structured developer training covering programming fundamentals and project-based practice, with an emphasis on shipping work rather than only completing exercises.",
+      "My entry into programming: an intensive Go piscine at Cole Tech Yard. It was the first time I wrote code every day, worked through exercises I could not solve at first, and learned to read errors instead of avoiding them.",
     highlights: [
-      "Project-based learning",
-      "Peer and mentor feedback",
-      "Applied practice across Go, Python and the web stack",
+      "Daily Go exercises, shell scripts included (piscine-go)",
+      "Built ascii-art-web, go-reloaded and cli-app",
+      "Learned to debug by reading the error, not guessing",
+    ],
+  },
+  {
+    period: "Jul 2026",
+    title: "Learn2Earn Fellowship: Python",
+    kind: "Training",
+    description:
+      "A project-based fellowship where I started Python properly. Worked in a team on a Library Manager CLI, owning the delete-a-book flow, then moved into AI engineering and retrieval-augmented generation.",
+    highlights: [
+      "Team project: Library Manager CLI (delete-book flow)",
+      "Python fundamentals through to files, APIs and libraries",
+      "Peer and mentor review on every project",
     ],
   },
 ];
@@ -284,13 +313,13 @@ export const contactChannels = [
   {
     id: "linkedin",
     label: "LinkedIn",
-    value: "Profile coming soon",
+    value: "linkedin.com/in/valentine-agu-58b61739b",
     href: siteConfig.linkedin,
   },
   {
     id: "email",
     label: "Email",
-    value: "Address coming soon",
+    value: "aguval007@gmail.com",
     href: siteConfig.email ? `mailto:${siteConfig.email}` : null,
   },
 ] as const;
