@@ -44,8 +44,8 @@ export default function ProfilePhoto() {
           src={src}
           alt={
             isPlaceholder
-              ? "Profile photograph placeholder for Valentine Agu"
-              : "Valentine Agu, AI engineer"
+              ? "Profile photograph placeholder for Okechukwu Agu"
+              : "Okechukwu Agu, AI engineer"
           }
           width={1000}
           height={1250}

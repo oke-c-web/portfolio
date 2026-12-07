@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   authors: [{ name: siteConfig.name, url: siteConfig.github }],
   creator: siteConfig.name,
   keywords: [
-    "Valentine Agu",
+    "Okechukwu Agu",
     "AI engineer",
     "AI engineer",
     "Python developer",

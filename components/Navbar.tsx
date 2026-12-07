@@ -79,7 +79,7 @@ export default function Navbar() {
       <div className={`container ${styles.inner}`}>
         <a href="#home" className={styles.brand} onClick={close}>
           <span className={styles.brandMark} aria-hidden="true">
-            VA
+            OA
           </span>
           <span className={styles.brandText}>{siteConfig.shortName}</span>
         </a>

@@ -1,6 +1,6 @@
-# Valentine Agu — Developer Portfolio
+# Okechukwu Agu — Developer Portfolio
 
-A personal developer portfolio for **Valentine Agu** — *Aspiring AI Engineer | Software Developer*.
+A personal developer portfolio for **Okechukwu Agu** — *AI Engineer | RAG, Python and Go*.
 
 Modern dark interface, green accent, responsive layout, accessible markup, SEO metadata, and a contact form that sends a real email through a configured provider.
 
@@ -276,4 +276,4 @@ Also note: the **Go Projects** card links `valage` and `go-reloaded` because tho
 
 ## License
 
-MIT — see the repository for details. Content and photographs belong to Valentine Agu.
+MIT — see the repository for details. Content and photographs belong to Okechukwu Agu.

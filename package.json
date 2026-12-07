@@ -2,8 +2,8 @@
   "name": "valentine-agu-portfolio",
   "version": "1.0.0",
   "private": true,
-  "description": "Personal developer portfolio for Valentine Agu \u2014 Software Developer | Aspiring AI Engineer.",
-  "author": "Valentine Agu",
+  "description": "Personal developer portfolio for Okechukwu Agu \u2014 AI Engineer | RAG, Python and Go.",
+  "author": "Okechukwu Agu",
   "license": "MIT",
   "engines": {
     "node": ">=20.9.0"

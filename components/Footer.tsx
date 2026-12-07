@@ -12,7 +12,7 @@ export default function Footer() {
         <div className={styles.identity}>
           <a href="#home" className={styles.name}>
             <span className={styles.mark} aria-hidden="true">
-              VA
+              OA
             </span>
             {siteConfig.name}
           </a>

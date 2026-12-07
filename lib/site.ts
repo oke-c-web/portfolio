@@ -52,17 +52,17 @@ export type JourneyItem = {
 const GITHUB_URL = "https://github.com/oke-c-web";
 
 export const siteConfig = {
-  name: "Valentine Agu",
-  shortName: "VALENTINE AGU",
+  name: "Okechukwu Agu",
+  shortName: "OKECHUKWU AGU",
   title: "AI Engineer | RAG, Python and Go",
   location: "Otukpo, Benue State, Nigeria",
   /** Used for canonical URLs, sitemap and social metadata. */
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://valentine-agu-portfolio.onrender.com",
   description:
-    "Valentine Agu is an AI engineer based in Otukpo, Nigeria, building retrieval-augmented applications and practical software with Go, Python, and modern web tooling.",
+    "Okechukwu Agu is an AI engineer based in Otukpo, Nigeria, building retrieval-augmented applications and practical software with Go, Python, and modern web tooling.",
   headline: "Building Ideas Into Real-World Software.",
   intro:
-    "I'm Valentine Agu, an AI engineer building practical solutions: retrieval-augmented applications, backend services, and the interfaces on top of them.",
+    "I'm Okechukwu Agu, an AI engineer building practical solutions: retrieval-augmented applications, backend services, and the interfaces on top of them.",
   github: GITHUB_URL,
   linkedin: "https://www.linkedin.com/in/valentine-agu-58b61739b" as string | null,
   email: "aguval007@gmail.com" as string | null,
